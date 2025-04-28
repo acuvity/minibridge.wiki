@@ -6,7 +6,8 @@ A Rego policy **must** always start with **package main** and can expose
 - `reasons`, a list of string that is used to provided information if not allowed (optional)
 - `mcp`, an eventual mutation of the `input.mcp` object
 
-> [!NOTE] > `allow` must be returned for a policy to be valid
+> [!NOTE]
+> `allow` must be returned for a policy to be valid
 
 The `input` passed to the policy is composed of
 
