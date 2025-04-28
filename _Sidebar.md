@@ -1,7 +1,6 @@
 # Minibridge
 
-- [A Lightweight Security Layer for MCP Servers](https://github.com/acuvity/minibridge/wiki)
-- [Example](https://github.com/acuvity/minibridge/wiki#example-configuring-minibridge-in-your-mcp-client)
+- [Home](https://github.com/acuvity/minibridge/wiki)
 
 ## Learn
 

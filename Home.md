@@ -39,7 +39,7 @@ To route requests through Minibridge (enabling SBOM checks, policy enforcement, 
 > Your client must be able to resolve the path of the binary.
 > If you see an error like `MCP fetch: spawn minibridge ENOENT`, set the `command` parameter above to the full path of minibridge (`which minibridge` will give you the full path).
 
-## Next Steps
+## Learn more
 
 1. [Resources Integrity Check](https://github.com/acuvity/minibridge/wiki/Resources-Integrity-Check)
 

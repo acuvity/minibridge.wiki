@@ -1,5 +1,3 @@
-## 4. Secure Container Execution & Remote Deployment
-
 **Minibridge** itself can run inside hardened containers for production use. At Acuvity, we've produced a suite of [safe containers](https://hub.docker.com/u/acuvity?page=1&search=mcp-server) leveraging **ARC**.
 
 **ARC** stands for **Acuvity Runtime Container**—your secure, production-ready environment for running any MCP server with confidence featuring:

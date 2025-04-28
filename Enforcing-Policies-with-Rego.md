@@ -1,5 +1,3 @@
-## 2. Enforcing Policies with Rego
-
 Leverage [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) and Rego policies to codify governance rules against incoming or outgoing MCP messages.
 
 A Rego policy **must** always start with **package main** and can expose

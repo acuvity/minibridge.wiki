@@ -1,5 +1,3 @@
-## 3. Run your MCP servers over the network
-
 If your client supports the `http/sse` protocol (like Cursor, VSCode, etc.), just start Minibridge locally in `http/sse` mode like:
 
 ```console
