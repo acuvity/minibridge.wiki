@@ -4,7 +4,7 @@
 
 ## Learn
 
-1. [Deployment modes](/Deployments)
+1. [Deployment modes](Deployments)
 1. [Resources Integrity Check](https://github.com/acuvity/minibridge/wiki/Resources-Integrity-Check)
 
 1. [Enforcing Policies with Rego](https://github.com/acuvity/minibridge/wiki/Enforcing-Policies-with-Rego)
