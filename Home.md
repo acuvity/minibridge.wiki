@@ -38,15 +38,3 @@ To route requests through Minibridge (enabling SBOM checks, policy enforcement, 
 > [!IMPORTANT]
 > Your client must be able to resolve the path of the binary.
 > If you see an error like `MCP fetch: spawn minibridge ENOENT`, set the `command` parameter above to the full path of minibridge (`which minibridge` will give you the full path).
-
-## Learn more
-
-[Deployment types](https://github.com/acuvity/minibridge/wiki/Deployments)
-
-1. [Resources Integrity Check](https://github.com/acuvity/minibridge/wiki/Resources-Integrity-Check)
-
-2. [Enforcing Policies with Rego](https://github.com/acuvity/minibridge/wiki/Enforcing-Policies-with-Rego)
-
-3. [Run your MCP servers over the network](https://github.com/acuvity/minibridge/wiki/Run-your-MCP-servers-over-the-network)
-
-4. [Secure Container Execution & Remote Deployment](https://github.com/acuvity/minibridge/wiki/Secure-Container-Execution-&-Remote-Deployment)
