@@ -41,6 +41,8 @@ To route requests through Minibridge (enabling SBOM checks, policy enforcement, 
 
 ## Learn more
 
+[Deployment types](https://github.com/acuvity/minibridge/wiki/Deployments)
+
 1. [Resources Integrity Check](https://github.com/acuvity/minibridge/wiki/Resources-Integrity-Check)
 
 2. [Enforcing Policies with Rego](https://github.com/acuvity/minibridge/wiki/Enforcing-Policies-with-Rego)
