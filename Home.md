@@ -41,4 +41,4 @@ To route requests through Minibridge (enabling SBOM checks, policy enforcement, 
 
 ## Next Steps
 
-1. [Resources Integrity Check](introduction/1.-Resources-Integrity-Check.md)
+1. [Resources Integrity Check](introduction/1.-Resources-Integrity-Check)
