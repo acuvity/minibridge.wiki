@@ -4,6 +4,7 @@
 - [Deployment modes](Deployments-modes)
 - [Policer API](Policer-API)
 - [Integrity Check](Integrity-Check)
+- [OpenTelemetry](OpenTelemetry)
 
 ## Learn
 

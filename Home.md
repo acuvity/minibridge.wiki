@@ -39,4 +39,4 @@ To route requests through Minibridge (enabling SBOM checks, policy enforcement, 
 
 ## Learn more
 
-Check the menu right menu to continue learning about Minibridge.
+Check the sidebar menu to continue learning about Minibridge.

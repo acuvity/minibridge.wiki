@@ -17,3 +17,12 @@ To verify that an MCP server still matches a previously generated SBOM file:
 ```console
 minibridge scan check server.sbom -- uvx mcp-server-fetch
 ```
+
+### Dump everything
+
+Dump all the tools, prompts, resources and resource templates of a particular
+MCP Server.
+
+For example:
+
+    minibridge scan dump -- npx @modelcontextprotocol/server-everything
