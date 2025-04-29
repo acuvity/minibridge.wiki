@@ -1,8 +1,8 @@
 # Minibridge
 
-- [Home](https://github.com/acuvity/minibridge/wiki)
+- [Quickstart](https://github.com/acuvity/minibridge/wiki)
 - [Deployment modes](Deployments)
-- [Policer API](Policer)
+- [Policer API](Policer-API)
 
 ## Learn
 

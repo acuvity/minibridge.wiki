@@ -1,5 +1,3 @@
-## Policer
-
 While Minibridge already offers advanced features such as strong client
 authentication and native WebSocket support, it can be further enhanced through
 integration with a Policer. A Policer is responsible for:
