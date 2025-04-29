@@ -1,6 +1,6 @@
 # Minibridge
 
-- [Quickstart](https://github.com/acuvity/minibridge/wiki)
+- [Quickstart](Home)
 - [Deployment modes](Deployments-modes)
 - [Policer API](Policer-API)
 - [Integrity Check](Integrity-Check)
