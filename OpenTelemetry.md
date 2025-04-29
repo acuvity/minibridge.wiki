@@ -7,7 +7,8 @@ For example, to start Minibridge with OTEL support over GRPC:
 > You must have an OpenTelemtry server running
 
 ```console
-OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:14318 ./minibridge aio --listen :8000 -- uvx mcp-server-fetch
+OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:14318 \
+    ./minibridge aio --listen :8000 -- uvx mcp-server-fetch
 ```
 
 ![otel](https://github.com/acuvity/minibridge/blob/main/assets/imgs/otel.png?raw=true)
