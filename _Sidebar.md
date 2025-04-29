@@ -7,7 +7,7 @@
 
 ## Learn
 
-- [Resources Integrity Check](Resources-Integrity-Check)
+- [Online Integrity Check](Online-Integrity-Check)
 - [Enforcing Policies with Rego](Enforcing-Policies-with-Rego)
 - [Run your MCP servers over the network](Run-your-MCP-servers-over-the-network)
 - [Secure Container Execution & Remote Deployment](Secure-Container-Execution-&-Remote-Deployment)
