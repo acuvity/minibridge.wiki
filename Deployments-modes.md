@@ -58,9 +58,11 @@ You can now connect directly using a websocket client:
 
     wscat --connect ws://127.0.0.1:8000/ws
 
-> NOTE: use the `wss` scheme if you have started Minibridge backend with TLS.
+> [!NOTE]
+> Use the `wss` scheme if you have started Minibridge backend with TLS.
 
-> NOTE: Today, Minibridge backend only supports MCP server over stdio.
+> [!NOTE]
+> Today, Minibridge backend only supports MCP server over stdio.
 
 In order to secure the connections, you need to enable HTTPS for incoming
 connections:

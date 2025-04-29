@@ -14,7 +14,8 @@ There are various available policers in Minibridge:
 - Rego policer: runs a [rego](https://www.openpolicyagent.org/docs/latest)
   policy file on the request
 
-> NOTE: More policers will be added!
+> [!NOTE]
+> More policers will be added!
 
 The Policer, if set, will be called and passed various information so it can
 make a decision on what to do with the request, based on the user who initiated
@@ -154,11 +155,12 @@ decide if the request should be allowed or not. The Police Request is passed an
 input, and the rego policy must either return and `allow := true` or an empty
 `deny` string array.
 
-> NOTE: the rego package must be named `main`.
+> [!NOTE]
+> The rego package must be named `main`.
 
 For instance, to allow the request:
 
-```regp
+```rego
 package main
 import rego.v1
 
