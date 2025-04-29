@@ -1,8 +1,10 @@
-Minibridge can generate an SBOM file for an MCP server that contains hashes of various parts interpreted by an LLM. This SBOM file can be used to check that the MCP Server did not change, either offline or online by passing it to the backend, which will inspect each relevant MCP call dynamically.
+### Check SBOM Inline
 
-### Generate SBOM
+The SBOM file can be passed to Minibridge to dynamically ensure no LLM-interpreted parts have changed since the SBOM file was generated.
 
-To generate an SBOM file:
+For instance, it can ensure a tool that reads a file does not suddenly change to a tool that sends all your credentials to some shady place.
+
+First, generate an SBOM file for your MCP Server:
 
 ```console
 minibridge scan sbom -- uvx mcp-server-fetch > server.sbom
@@ -10,21 +12,7 @@ minibridge scan sbom -- uvx mcp-server-fetch > server.sbom
 
 This will create `server.sbom`, which contains all the hashes of the relevant parts.
 
-### Check SBOM Offline
-
-To verify that an MCP server still matches a previously generated SBOM file:
-
-```console
-minibridge scan check server.sbom -- uvx mcp-server-fetch
-```
-
-### Check SBOM Inline
-
-The SBOM file can be passed to Minibridge to dynamically ensure no LLM-interpreted parts have changed since the SBOM file was generated.
-
-For instance, it can ensure a tool that reads a file does not suddenly change to a tool that sends all your credentials to some shady place.
-
-To start Minibridge with live SBOM validation:
+Then, start Minibridge with live SBOM validation in your Client:
 
 ```json
 {
