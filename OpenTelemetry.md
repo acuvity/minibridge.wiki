@@ -8,7 +8,7 @@ For example, to start Minibridge with OTEL support over GRPC:
 
 ```console
 OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:14318 \
-./minibridge aio --listen :8000 -- uvx mcp-server-fetch
+    ./minibridge aio --listen :8000 -- uvx mcp-server-fetch
 ```
 
 ![otel](https://github.com/acuvity/minibridge/blob/main/assets/imgs/otel.png?raw=true)
