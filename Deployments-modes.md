@@ -62,7 +62,7 @@ You can now connect directly using a websocket client:
 > Use the `wss` scheme if you have started Minibridge backend with TLS.
 
 > [!NOTE]
-> Today, Minibridge backend only supports MCP server over stdio.
+> Minibridge backend only supports MCP server over stdio.
 
 In order to secure the connections, you need to enable HTTPS for incoming
 connections:
