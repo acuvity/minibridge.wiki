@@ -5,6 +5,7 @@
 - [Policer API](Policer-API)
 - [Integrity Check](Integrity-Check)
 - [OpenTelemetry](OpenTelemetry)
+- [Flags & Environment variables](Flags-&-Environment-Variables)
 
 ## Learn
 
