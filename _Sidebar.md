@@ -16,3 +16,4 @@
 ## Leverage Minibridge to Secure your MCP Server
 
 - [Secure Container Execution & Remote Deployment](Secure-Container-Execution-&-Remote-Deployment)
+- [Secure Container using HTTPs](Secure-Container-using-HTTPs)
