@@ -237,15 +237,13 @@ You need to enable the policer enforcement and mount your rego file to replace t
       "command": "docker",
       "args": [
         "run",
-        "-e",
-        "MINIBRIDGE_POLICER_ENFORCE=true",
+        "--rm",
+        "-i",
+        "--read-only",
         "-e",
         "MINIBRIDGE_LOG_LEVEL=debug",
         "-v",
         "/tmp/example.rego:/policy.rego",
-        "-i",
-        "--rm",
-        "--read-only",
         "docker.io/acuvity/mcp-server-fetch:2025.4.7"
       ]
     }
@@ -264,11 +262,11 @@ When running the Secure MCP Server, you can pass an additional variable to chang
       "command": "docker",
       "args": [
         "run",
-        "-e",
-        "MINIBRIDGE_LOG_LEVEL=debug",
         "-i",
         "--rm",
         "--read-only",
+        "-e",
+        "MINIBRIDGE_LOG_LEVEL=debug",
         "docker.io/acuvity/mcp-server-fetch:2025.4.7"
       ]
     }

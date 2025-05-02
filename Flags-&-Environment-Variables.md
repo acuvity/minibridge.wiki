@@ -4,7 +4,7 @@
 
 Here is an example:
 
-```bash
+```console
 --policer-enforce=true
 ```
 
@@ -23,7 +23,7 @@ MINIBRIDGE_POLICER_ENFORCE=true
 
 See a snapshot of all the flags supported by Minibridge AIO.
 
-```bash
+```console
 minibridge aio -h
 Start an all-in-one minibridge frontend and backend
 
@@ -65,7 +65,7 @@ Global Flags:
 
 Below is the list of environment variables for all the command flags:
 
-```bash
+```console
 MINIBRIDGE_AGENT_TOKEN=<string>
 MINIBRIDGE_CORS_ORIGIN=<string>
 MINIBRIDGE_ENDPOINT_MESSAGES=<string>
