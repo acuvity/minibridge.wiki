@@ -25,7 +25,8 @@ You can then start Minibridge, using either the aio or backend subcommand, with
 the following arguments to start an HTTP policer:
 
     minibridge aio --policer-type http \
-      --policer-http-url https://policer.acme.com/police --policer-http-token $PTOKEN
+      --policer-http-url https://policer.acme.com/police \
+      --policer-http-bearer-token $PTOKEN
 
 Or using with the following command to start Minibridge with a Rego policer:
 
