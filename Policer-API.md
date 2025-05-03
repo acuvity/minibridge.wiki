@@ -93,7 +93,7 @@ overwritten with the original ID anyway.
 #### HTTP Policer
 
 The HTTP Policer will receive the Police Request as `POST` on the url provided
-by `--provider-http-url`.
+by `--policer-http-url`.
 
 To allow the request or response, the HTTP Policer must respond with:
 
