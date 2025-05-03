@@ -46,7 +46,8 @@ The Policer will receives the following information:
 {
   "type": "request|response"
   "agent": {
-    "token": "<agent-token>",
+    "user": "user",
+    "user": "password",
     "userAgent": "curl/7.54.1",
     "remoteAddr": "10.0.1.265:44536",
   },
@@ -180,8 +181,8 @@ allow if {
 }
 
 reasons contains msg if {
-  input.agent.token == ""
-  msg := "you must send a token"
+  input.agent.password == ""
+  msg := "invalid credentials"
 }
 
 reasons contains msg if {
@@ -197,13 +198,25 @@ The frontend can forward the agent credentials using two modes.
 
 #### Global
 
-This mode uses a single token set during the Minibridge frontend startup. It is
+This mode sets authentication for the agent during the Minibridge frontend startup. It is
 useful when there is only one user of the bridge — such as when it is running on a
 user’s laptop and connecting to a remote Minibridge backend.
 
-To start the frontend in that mode:
+It supports `Basic` and `Bearer` authentication schemes.
+
+To start the frontend in auth `Basic`:
+
+    minibridge frontend -l :8000 -A wss://backend.minibridge.acme.com/ws \
+        --agent-user "user" --agent-pass "S3cr3t"
+
+Or, to start the frontend in auth `Bearer`:
 
     minibridge frontend -l :8000 -A wss://backend.minibridge.acme.com/ws --agent-token "$TOKEN"
+
+> [!NOTE]
+> If Minibridge frontend is not connecting to the backend using TLS, it will refuse
+> to send the credentials. It will print a warning when that happens and nothing 
+> will likely work. Make sure to always use TLS when you forward credentials to the backend.
 
 #### Forward
 
@@ -213,4 +226,9 @@ the policer to authenticate multiple callers.
 
 To start the frontend in that mode:
 
-    minibridge frontend -l :8000 -A wss://backend.minibridge.acme.com/ws --agent-token-passthrough
+    minibridge frontend -l :8000 -A wss://backend.minibridge.acme.com/ws --agent-auth-passthrough
+
+> [!NOTE]
+> If Minibridge frontend is not connecting to the backend using TLS, it will refuse
+> to forward the `Authorization` header. It will print a warning when that happens and nothing 
+> will likely work. Make sure to always use TLS when you forward credentials to the backend.
