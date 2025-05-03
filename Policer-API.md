@@ -47,7 +47,7 @@ The Policer will receives the following information:
   "type": "request|response"
   "agent": {
     "user": "user",
-    "user": "password",
+    "password": "password",
     "userAgent": "curl/7.54.1",
     "remoteAddr": "10.0.1.265:44536",
   },
