@@ -1,3 +1,9 @@
+Minibridge can be deployed in different modes:
+
+- [All In One](#all-in-one) which starts a frontend and a backend in a single process
+- [Backend](#backend) which is responsible for spawning a different process per MCP server
+- [Frontend](#frontend) which is responsible for fowarding the client traffic to the backend
+
 ## All In One
 
 Minibridge can act as a single gateway positioned in front of a standard
