@@ -1,2 +1,7 @@
-Our vision is to be able to have one agent which would have access to multiple Secure MCP Servers.
-Users will be able to authenticate to a web application. Given their JWT token, the user will have access (or not) to certain tools or certain data.
+### Philosophy
+
+Minibridge helps developers secure their MCP communications, plain and simple. At Acuvity, we believe you should be able to run a Secure MCP Server without ever handing your credentials to someone else.
+
+### Goal
+
+Our goal is to have a single agent that can connect to multiple tools or Secure MCP Servers. Users get access based on verified identity—if they’re cleared for it, they’re in; if not, they’re blocked.
