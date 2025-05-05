@@ -1,4 +1,4 @@
-## STDIO
+## Stdio
 
 Suppose your client configuration originally specifies an MCP server like this:
 
