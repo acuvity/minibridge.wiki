@@ -1,7 +1,9 @@
-If your client supports the `http/sse` protocol (like Cursor, VSCode, etc.), just start Minibridge locally in `http/sse` mode like:
+## With HTTP/SSE support
+
+If your client supports the `http/sse` protocol (like Cursor, VSCode, etc.), just start Minibridge in `http/sse` mode like:
 
 ```console
-minibridge --listen 127.0.0.1:8000 -- uvx mcp-server-fetch
+minibridge aio --listen 127.0.0.1:8000 -- uvx mcp-server-fetch
 ```
 
 Then configure your client to use http/sse like:
@@ -15,6 +17,8 @@ Then configure your client to use http/sse like:
   }
 }
 ```
+
+## Without HTTP/SSE support
 
 If the client doesn't support `http/sse` (like Claude Desktop), you can leverage Minibridge's tunneling feature by running it in Web Socket mode locally (without TLS). This mode consist of two parts:
 
