@@ -37,7 +37,7 @@ Frontend:
 {
     "mcpServers": {
         "acuvity-mcp-server-fetch": {
-            "command": "/Users/chris/Dev/gopath/bin/minibridge",
+            "command": "minibridge",
             "args": [
                 "frontend",
                 "--backend",

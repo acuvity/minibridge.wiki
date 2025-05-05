@@ -8,13 +8,21 @@
 - [OpenTelemetry](OpenTelemetry)
 - [Policer API](Policer-API)
 - [Example: Enforcing Policies with Rego](Enforcing-Policies-with-Rego)
+- [Authentication](Authentication)
 
 ## Secure MCP Servers
 
 - [Overview](Secure-Container-Overview)
-- [Local & Remote Deployments](Secure-Container-Deployments)
+
+### Docker
+
+- [Docker Deployment](Docker-Deployments)
 - [Run MCP Servers using HTTPs](Run-MCP-using-HTTPS)
-- [Authentication](Authentication)
+- [Rego Policies](Docker-with-Rego-policies)
+
+### Kubernetes
+
+- [Kubernetes Deployments](Kubernetes-Deployments)
 
 ## Going futher
 
