@@ -82,8 +82,8 @@ In that case, you can simply start your MCP Server with the TLS configuration:
 
 #### With a Client which can NOT connect to an HTTPS MCP Server
 
-Some other Clients (ex: Claude - See [Github Discussion](https://github.com/orgs/modelcontextprotocol/discussions/16)) don't support a direct connexion to your MCP Server.
-In that case, you will need to spawn a Minibridge backend for your MCP Server and an Minibridge frontend for your client:
+Some other Clients (ex: Claude - See [Github Discussion](https://github.com/orgs/modelcontextprotocol/discussions/16)) don't support a direct connexion to your Secure MCP Server.
+In that case, you will need to spawn a Minibridge backend for your MCP Server and an Minibridge frontend for your client.
 
 Minibridge Backend:
 
@@ -98,11 +98,15 @@ docker run --rm --read-only -p 8000:8000 \
 
 Minibridge Fontend:
 
+> [!NOTE]
+> The concept is similar to [running the MCP server over a private network](Run-MCP-servers-over-private-network#without-httpsse-support).
+> In this case, the minibridge frontend will connect to the minibridge backend using a secure websocket connection `wss://`
+
 ```json
 {
   "mcpServers": {
     "acuvity-mcp-server-fetch": {
-      "command": "/Users/chris/Dev/gopath/bin/minibridge",
+      "command": "minibridge",
       "args": [
         "frontend",
         "--backend",
@@ -114,9 +118,6 @@ Minibridge Fontend:
   }
 }
 ```
-
-> [!NOTE]
-> In this case, the minibridge frontend will connect to the minibridge backend using a secure websocket connection
 
 > [!NOTE]
 > Today, you should run one minibridge frontend per minibridge backend.
