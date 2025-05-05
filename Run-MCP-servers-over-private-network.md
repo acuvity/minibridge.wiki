@@ -1,3 +1,10 @@
+Minibridge allows you to deploy your MCP Server on private and public networks
+
+> [!CAUTION]
+> Running tools over the public network without any encryption or
+> authentication is secure. This page gives the overall communication process.
+> We recommend to read [Run MCP Servers using HTTPS](Run-MCP-using-HTTPS) and [Authentication](Authentication) before moving to production.
+
 ## With HTTP/SSE support
 
 If your client supports the `http/sse` protocol (like Cursor, VSCode, etc.), just start Minibridge in `http/sse` mode like:
@@ -47,6 +54,3 @@ Then configure your client to use Minibridge as a gateway:
 ```
 
 Congratulations, you have configured your Minibridge to communicate with another Minibridge over the network!
-
-> [!CAUTION]
-> Of course running tools over the network without any encryption (TLS) or authentication is not very secure. This is just to outline the overall communication process.
