@@ -82,7 +82,7 @@ In that case, you can simply start your MCP Server with the TLS configuration:
 
 #### With a Client which can NOT connect to an HTTPS MCP Server
 
-Some other Clients (ex: Claude) don't support a direct connexion to your MCP Server.
+Some other Clients (ex: Claude - See [Github Discussion](https://github.com/orgs/modelcontextprotocol/discussions/16)) don't support a direct connexion to your MCP Server.
 In that case, you will need to spawn a Minibridge backend for your MCP Server and an Minibridge frontend for your client:
 
 Minibridge Backend:
@@ -100,19 +100,19 @@ Minibridge Fontend:
 
 ```json
 {
-    "mcpServers": {
-        "acuvity-mcp-server-fetch": {
-            "command": "/Users/chris/Dev/gopath/bin/minibridge",
-            "args": [
-                "frontend",
-                "--backend",
-                "wss://127.0.0.1:8000/ws",
-                "--tls-client-backend-ca",
-                "/tmp/certs/server.crt"
-            ]
-        }
+  "mcpServers": {
+    "acuvity-mcp-server-fetch": {
+      "command": "/Users/chris/Dev/gopath/bin/minibridge",
+      "args": [
+        "frontend",
+        "--backend",
+        "wss://127.0.0.1:8000/ws",
+        "--tls-client-backend-ca",
+        "/tmp/certs/server.crt"
+      ]
     }
-
+  }
+}
 ```
 
 > [!NOTE]

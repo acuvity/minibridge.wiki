@@ -2,18 +2,20 @@
 
 - [Quickstart](Home)
 - [Deployment modes](Deployments-modes)
-- [Policer API](Policer-API)
-- [Integrity Check](Integrity-Check)
-- [OpenTelemetry](OpenTelemetry)
-- [Flags & Environment variables](Flags-&-Environment-Variables)
-
-## Learn
-
-- [Online Integrity Check](Online-Integrity-Check)
-- [Enforcing Policies with Rego](Enforcing-Policies-with-Rego)
 - [Run your MCP servers over the network](Run-your-MCP-servers-over-the-network)
+- [Integrity Check](Integrity-check)
+- [Flags & Environment variables](Flags-&-Environment-Variables)
+- [OpenTelemetry](OpenTelemetry)
+- [Policer API](Policer-API)
+- [Example: Enforcing Policies with Rego](Enforcing-Policies-with-Rego)
 
-## Leverage Minibridge to Secure your MCP Server
+## Secure MCP Servers
 
-- [Secure Container Execution & Remote Deployment](Secure-Container-Execution-&-Remote-Deployment)
+- [Overview](Secure-Container-Overview)
+- [Local & Remote Deployments](Secure-Container-Deployments)
 - [Secure Container using HTTPs](Secure-Container-using-HTTPs)
+- [Authentication](Authentication)
+
+## Going futher
+
+- [Vision](Vision)
