@@ -1,14 +1,19 @@
 # Minibridge
 
-- [Quickstart](Home)
+- [Home](Home)
+- [Quickstart](Quickstart)
 - [Deployment modes](Deployments-modes)
-- [Run MCP servers over private network](Run-MCP-servers-over-private-network)
+
 - [Integrity Check](Integrity-check)
-- [Flags & Environment variables](Flags-&-Environment-Variables)
+- [Policer](Policer-API)
 - [OpenTelemetry](OpenTelemetry)
-- [Policer API](Policer-API)
+- [Flags & Environment variables](Flags-&-Environment-Variables)
 - [Example: Enforcing Policies with Rego](Enforcing-Policies-with-Rego)
 - [Authentication](Authentication)
+
+## Learn
+
+- [Run MCP servers over private network](Run-MCP-servers-over-private-network)
 
 ## Secure MCP Servers
 

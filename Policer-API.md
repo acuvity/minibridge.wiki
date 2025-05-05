@@ -194,3 +194,5 @@ reasons contains msg if {
 ```
 
 Check out how the policer is leveraged to handle the [Authentication](Authentication)
+
+##### Example

@@ -4,7 +4,7 @@ OTEL [standard env variables](https://opentelemetry.io/docs/specs/otel/configura
 For example, to start Minibridge with OTEL support over GRPC:
 
 > [!NOTE]
-> You must have an OpenTelemtry server running
+> You must have an OpenTelemetry server running
 
 ```console
 OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:14318 \
