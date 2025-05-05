@@ -1,4 +1,4 @@
-Using them in your client (for example Claude desktop) is as simple as:
+To deploy a Secure MCP Server using docker, simply use the following JSON definition:
 
 ```json
 {
@@ -16,3 +16,5 @@ Using them in your client (for example Claude desktop) is as simple as:
   }
 }
 ```
+
+The Secure MCP Server expose a **Minibridge AIO** and you can specify all the Minibridge arguments via an environment variable.
