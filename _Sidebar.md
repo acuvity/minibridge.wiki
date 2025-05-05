@@ -1,6 +1,5 @@
 # Minibridge
 
-- [Home](Home)
 - [Quickstart](Quickstart)
 - [Deployment modes](Deployments-modes)
 
