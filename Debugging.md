@@ -20,5 +20,5 @@ When running the Secure MCP Server, you can pass an additional variable to chang
 ```
 
 > [!NOTE]
-> See all [Flags & Environment variables](Flags-&-Environment-Variables)
+> See all [Arguments](Arguments)
 > related to Minibridge.

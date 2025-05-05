@@ -62,6 +62,12 @@ The Policer will receives the following information:
 
 The Policer can use this information to decide if the request should be denied.
 
+The `agent` contains the information about the caller which are useful to handle the [Authentication](Authentication):
+
+- `user`/`password` the username/password when using a Basic Authentication. Password contains the token if you are using a Bearer Authentication.
+- `userAgent` the user agent of the caller
+- `remoteAddr` the caller address as seen by the minibridge frontend. The address is passed to the minibridge backend.
+
 #### Police Response
 
 The policer must return a response with the following information:
@@ -148,10 +154,6 @@ allow if {
 	count(reasons) == 0
 }
 ```
-
-> [!TIP]
-> Check out how the policer is leveraged to handle the
-> [Authentication](Authentication)
 
 #### HTTP Policer
 

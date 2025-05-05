@@ -2,16 +2,14 @@
 
 - [Quickstart](Quickstart)
 - [Deployment modes](Deployments-modes)
-
 - [Integrity Check](Integrity-check)
 - [Policer](Policer)
 - [OpenTelemetry](OpenTelemetry)
-- [Flags & Environment variables](Flags-&-Environment-Variables)
-- [Example: Enforcing Policies with Rego](Enforcing-Policies-with-Rego)
-- [Authentication](Authentication)
+- [Passing Arguments](Arguments)
 
 ## Learn
 
+- [Authentication](Authentication)
 - [Run MCP servers over private network](Run-MCP-servers-over-private-network)
 
 ## Secure MCP Servers
