@@ -1,6 +1,8 @@
 The Secure MCP Servers have a built-in policer which is disabled by default.
 
-You can specify turn on the enforcement of the policer or specify your rego file
+You can specify an argument to turn on the enforcement, or specify your rego file.
+
+### Enforce default policy
 
 ```json
 {
@@ -21,12 +23,13 @@ You can specify turn on the enforcement of the policer or specify your rego file
 }
 ```
 
-Or, you can specify your own rego implementation.
+### Replace default policy
 
-Given the same example as in section "[Enforcing Policies with Rego](Enforcing-Policies-with-Rego)", you can define a file in `/tmp/example.rego` and replace the current `policy.rego` file
+Optionally, you can specify your own rego implementation.
+
+Given the same example as in section "[Policer](Policer)", you can define a file in `/tmp/example.rego` and replace the current `policy.rego` file
 
 ```Rego
-# https://play.openpolicyagent.org/p/rXaL9fM0CZ
 package main
 
 import rego.v1
@@ -47,7 +50,7 @@ allow if {
 }
 ```
 
-You need to enable the policer enforcement and mount your rego file to replace the embedded `policy.rego`.
+You need to enable the policer enforcement and mount your rego file to replace the embedded policy called `policy.rego`.
 
 ```json
 {

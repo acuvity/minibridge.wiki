@@ -59,3 +59,7 @@ Each container is packaged with a Helm chart for easy deployment to your cluster
 > [!NOTE]
 > All the published containers have a latest tag that points to the latest version currently supported.
 > The Helm Chart do not use the latest tag, they are pinned to a specific version for consistency and reproducibility across deployments.
+
+## List of all Secure MCP Servers
+
+Find all the [MCP Secure Servers](https://mcp.acuvity.ai/) which have been verified and open sourced. If your MCP Server is not available, feel free to [submit a request](https://github.com/acuvity/mcp-servers-registry/issues/new?template=add-mcp-server.yaml).

@@ -5,6 +5,7 @@
 - [Integrity Check](Integrity-check)
 - [Policer](Policer)
 - [OpenTelemetry](OpenTelemetry)
+- [Health Server & Metrics](Metrics)
 - [Passing Arguments](Arguments)
 
 ## Learn
@@ -20,4 +21,4 @@
 
 ### Kubernetes
 
-- [Kubernetes Deployments](Kubernetes-Deployments)
+- [Deploy](Kubernetes-Deploy)
