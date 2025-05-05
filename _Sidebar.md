@@ -1,6 +1,5 @@
 # Minibridge
 
-- [Philosophy](Philosophy)
 - [Quickstart](Home)
 - [Deployment modes](Deployments-modes)
 - [Run MCP servers over private network](Run-MCP-servers-over-private-network)
