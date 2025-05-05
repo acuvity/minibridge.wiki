@@ -40,7 +40,7 @@ Minibridge allows you to deploy your MCP Server using `http/sse`:
 > [!CAUTION]
 > Running tools over the public network without any encryption or
 > authentication is not secure. This page gives the overall communication process.
-> We strongly recommend to read [Run MCP Servers using HTTPS](Run-MCP-using-HTTPS) and [Authentication](Authentication) before moving to production.
+> We strongly recommend to read [Enable TLS](Docker-Enable-TLS) and [Authentication](Authentication) before moving to production.
 
 ## With Client support
 
