@@ -9,6 +9,7 @@
 
 ## Learn
 
+- [TLS](Enable-TLS)
 - [Authentication](Authentication)
 - [Run MCP servers over private network](Run-MCP-servers-over-private-network)
 
@@ -18,8 +19,8 @@
 
 ### Docker
 
-- [Docker Deployment](Docker-Deployments)
-- [Run MCP Servers using HTTPs](Run-MCP-using-HTTPS)
+- [Deploy](Docker-Deploy)
+- [Enable TLS](Docker-Enable-TLS)
 - [Rego Policies](Docker-with-Rego-policies)
 
 ### Kubernetes

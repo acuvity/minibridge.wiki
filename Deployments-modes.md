@@ -26,6 +26,8 @@ You can connect directly using an HTTP client:
       -X POST \
       -d '{"jsonrpc":"2.0","id":2,"method":"tools/list"}'
 
+#### With TLS
+
 In order to secure the connections, you need to enable HTTPS for incoming
 connections:
 
@@ -69,6 +71,8 @@ You can now connect directly using a websocket client:
 
 > [!NOTE]
 > Minibridge backend only supports MCP server over stdio.
+
+#### With TLS
 
 In order to secure the connections, you need to enable HTTPS for incoming
 connections:
@@ -124,6 +128,8 @@ You can connect directly using an HTTP client:
     $ curl http://127.0.0.1:8001/message?sessionId=UID \
       -X POST \
       -d '{"jsonrpc":"2.0","id":2,"method":"tools/list"}'
+
+#### With TLS
 
 In order to secure the connections, you need to enable HTTPS for incoming
 connections:
