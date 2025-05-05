@@ -9,7 +9,7 @@
 
 ## Learn
 
-- [Secure MCP Servers](Secure-MCP-Servers)
+- [Overview](Overview)
 - [Authentication](Authentication)
 
 ### Docker
