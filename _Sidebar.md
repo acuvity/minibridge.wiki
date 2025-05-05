@@ -9,7 +9,6 @@
 
 ## Learn
 
-- [TLS](Enable-TLS)
 - [Authentication](Authentication)
 - [Run MCP servers over private network](Run-MCP-servers-over-private-network)
 
