@@ -2,7 +2,7 @@
 
 - [Quickstart](Home)
 - [Deployment modes](Deployments-modes)
-- [Run your MCP servers over the network](Run-your-MCP-servers-over-the-network)
+- [Run MCP servers over private network](Run-MCP-servers-over-private-network)
 - [Integrity Check](Integrity-check)
 - [Flags & Environment variables](Flags-&-Environment-Variables)
 - [OpenTelemetry](OpenTelemetry)
