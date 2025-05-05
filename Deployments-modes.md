@@ -132,7 +132,7 @@ connections:
       --backend wss://127.0.0.1:8000/ws
       --tls-server-cert ./server-cert.pem \
       --tls-server-key ./server-key.pem \
-      --tls-server-client-ca client-ca.pem ]\
+      --tls-server-client-ca client-ca.pem \
       --tls-client-cert ./client-cert.pem \
       --tls-client-key ./client-key.pem \
       --tls-client-backend-ca ./backend-server-cert.pem
