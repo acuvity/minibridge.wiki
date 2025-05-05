@@ -9,12 +9,8 @@
 
 ## Learn
 
+- [Secure MCP Servers](Secure-MCP-Servers)
 - [Authentication](Authentication)
-- [Run MCP servers over private network](Run-MCP-servers-over-private-network)
-
-## Secure MCP Servers
-
-- [Overview](Secure-Container-Overview)
 
 ### Docker
 
