@@ -4,7 +4,7 @@
 - [Deployment modes](Deployments-modes)
 
 - [Integrity Check](Integrity-check)
-- [Policer](Policer-API)
+- [Policer](Policer)
 - [OpenTelemetry](OpenTelemetry)
 - [Flags & Environment variables](Flags-&-Environment-Variables)
 - [Example: Enforcing Policies with Rego](Enforcing-Policies-with-Rego)

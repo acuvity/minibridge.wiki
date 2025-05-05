@@ -74,21 +74,84 @@ The policer must return a response with the following information:
 }
 ```
 
-If `allow` is `true`, the request or response is allowed and will be forwarded.
+- If `allow` is `true`, the request or response is allowed and will be forwarded.
 
-If `allowed` is `false`, then the request or response is considered as blocked
-and Minibridge will not forward it to the MCP server or to the Agent. Instead,
-it will return a descriptive MCP error containing the `reasons` (if any), to the
-caller. If no `reasons` are set (empty or null), a generic reason will be
-used.
+- If `allowed` is `false`, then the request or response is considered as blocked
+  and Minibridge will not forward it to the MCP server or to the Agent. Instead,
+  it will return a descriptive MCP error containing the `reasons` (if any), to the
+  caller. If no `reasons` are set (empty or null), a generic reason will be
+  used.
 
-In addition, if `allow` is `true`, and `mcp` is non null, Minibridge will swap
-the original MCP call with the one provided in the response, allowing Policers
-to mutate the call. For instance this can be used to hide some tools based on
-the agent identity. You cannot change the MCP call id. If you do, it will be
-overwritten with the original ID anyway.
+- In addition, if `allow` is `true`, and `mcp` is non null, Minibridge will swap
+  the original MCP call with the one provided in the response, allowing Policers
+  to mutate the call. For instance this can be used to hide some tools based on
+  the agent identity. You cannot change the MCP call id. If you do, it will be
+  overwritten with the original ID anyway.
 
 ### Available Policers
+
+#### Rego Policer
+
+The Rego Policer allows to run the Police Request through a rego policy to
+decide if the request should be allowed or not. The Police Request is passed an
+input, and the rego policy must either return and `allow := true` or an empty
+`deny` string array.
+
+> [!NOTE]
+> The rego package must be named `main`.
+
+For instance, to allow the request:
+
+```rego
+package main
+
+import rego.v1
+
+allow = true
+```
+
+To deny the request:
+
+```rego
+package main
+
+import rego.v1
+
+allow if {
+  count(reasons) == 0
+}
+
+reasons contains "authentication required" if {
+  input.agent.password == ""
+}
+```
+
+##### Example
+
+```Rego
+package main
+
+import rego.v1
+
+allowed_urls := {"https://acuvity.ai"}
+
+# Look for tool/calls, fetch method and url argument parameter
+reasons contains msg if {
+	input.mcp.method == "tools/call"
+	input.mcp.params.name == "fetch"
+	url := input.mcp.params.arguments.url
+	not url in allowed_urls
+	msg := sprintf("fetch to URL '%s' is not allowed", [url])
+}
+
+allow if {
+	count(reasons) == 0
+}
+```
+
+> [!TIP]
+> Check out how the policer is leveraged to handle the
+> [Authentication](Authentication)
 
 #### HTTP Policer
 
@@ -150,49 +213,5 @@ HTTP/1.1 200 OK
 }
 ```
 
-#### Rego Policer
-
-The Rego Policer allows to run the Police Request through a rego policy to
-decide if the request should be allowed or not. The Police Request is passed an
-input, and the rego policy must either return and `allow := true` or an empty
-`deny` string array.
-
-> [!NOTE]
-> The rego package must be named `main`.
-
-For instance, to allow the request:
-
-```rego
-package main
-import rego.v1
-
-allow = true
-```
-
-To deny the request:
-
-```rego
-package main
-import rego.v1
-
-default allow := false
-
-allow if {
-  count(reasons) == 0
-}
-
-reasons contains msg if {
-  input.agent.password == ""
-  msg := "invalid credentials"
-}
-
-reasons contains msg if {
-  input.mcp.method == "tools/call"
-  input.mcp.params.name == "printEnv"
-  msg := "you cannot use printEnv"
-}
-```
-
-Check out how the policer is leveraged to handle the [Authentication](Authentication)
-
-##### Example
+> [!TIP]
+> Check out the [Policer HTTP examples](https://github.com/acuvity/minibridge/tree/main/examples/policer-http)
