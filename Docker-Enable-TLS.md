@@ -99,7 +99,7 @@ docker run --rm --read-only -p 8000:8000 \
 Minibridge Fontend:
 
 > [!NOTE]
-> The concept is similar to [running the MCP server over a private network](Run-MCP-servers-over-private-network#without-httpsse-support).
+> The concept is similar to [http/sse without Client support](Quickstart#without-client-support).
 > In this case, the minibridge frontend will connect to the minibridge backend using a secure websocket connection `wss://`
 
 ```json
