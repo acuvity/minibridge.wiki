@@ -2,7 +2,14 @@ Minibridge can be deployed in different modes:
 
 - [All In One](#all-in-one) which starts a frontend and a backend in a single process
 - [Backend](#backend) which is responsible for spawning a different process per MCP server
-- [Frontend](#frontend) which is responsible for fowarding the client traffic to the backend
+- [Frontend](#frontend) which is responsible for forwarding the client traffic to the backend
+
+> [!NOTE]
+> The Frontend supports the following MCP transports
+>
+> - [stdio](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports#stdio) for process to process communication
+> - [streamable http](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports#streamable-http) for over the network communication (replaces the `http/sse` in newer protocol versions)
+> - [http/sse](https://modelcontextprotocol.io/specification/2024-11-05/basic/transports#http-with-sse) for backward compatibility
 
 ## All In One
 
