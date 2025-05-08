@@ -92,7 +92,7 @@ You can now connect directly using a websocket client:
 
 > [!NOTE]
 > If the parameter given as a MCP server command is an actual valid URL, then the backend
-> will connect to that address using HTTP+SSE. For example `minibridge aio https://mcp.paypal.com`
+> will connect to that address using HTTP+SSE. For example `minibridge backend https://mcp.paypal.com`
 
 #### With TLS
 
