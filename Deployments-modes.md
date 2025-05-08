@@ -23,7 +23,16 @@ stdio-based MCP server.
 
 To start everything as a single process, run:
 
-    minibridge aio --listen :8000 -- npx @modelcontextprotocol/server-filesystem /tmp
+    minibridge aio --listen :8000 \
+        -- npx @modelcontextprotocol/server-filesystem /tmp
+
+> [!NOTE]
+> If you omit `--listen` then you can connect to minibridge using Stdio
+
+> [!NOTE] 
+> Instead of running the MCP Server as a process, you can connect to a remote MCP API
+> by using an URL. For instance `minibridge aio https://mcp.paypal.com` will create  bridge allowing
+> you to connect locally using Stdio, and a remote MCP server over the internet.
 
 This command launches both the frontend and backend within a single process,
 which can be useful in certain scenarios.
@@ -82,7 +91,8 @@ You can now connect directly using a websocket client:
 > Use the `wss` scheme if you have started Minibridge backend with TLS.
 
 > [!NOTE]
-> Minibridge backend only supports MCP server over stdio.
+> If the parameter given as a MCP server command is an actual valid URL, then the backend
+> will connect to that address using HTTP+SSE. For example `minibridge aio https://mcp.paypal.com`
 
 #### With TLS
 
