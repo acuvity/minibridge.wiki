@@ -4,6 +4,7 @@
 - [Deployment modes](Deployments-modes)
 - [Integrity Check](Integrity-check)
 - [Policer](Policer)
+- [OAuth](OAuth)
 - [OpenTelemetry](OpenTelemetry)
 - [Health Server & Metrics](Metrics)
 - [Passing Arguments](Arguments)
