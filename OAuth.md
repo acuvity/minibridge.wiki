@@ -1,5 +1,3 @@
-# Minibridge OAuth Support
-
 Minibridge provides OAuth 2.0 integration for MCP servers requiring authentication. The OAuth implementation varies based on the frontend configuration. Note that OAuth support is not available when the MCP server uses stdio on the backend.
 
 > [!NOTE] 
