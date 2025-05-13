@@ -2,6 +2,10 @@
 
 Minibridge provides OAuth 2.0 integration for MCP servers requiring authentication. The OAuth implementation varies based on the frontend configuration. Note that OAuth support is not available when the MCP server uses stdio on the backend.
 
+> [!NOTE] 
+> This OAuth integration feature is relatively new and may not work in all OAuth scenarios due to certain assumptions in the current implementation. We are actively working to improve compatibility and remove these limitations.
+>If you encounter an MCP server for which Minibridge cannot successfully perform OAuth authentication, please open an [issue on our GitHub repository](https://github.com/acuvity/minibridge/issues) with details about your configuration and the problems you experienced.
+
 ## Supported Configurations
 
 OAuth works in the following scenarios:
