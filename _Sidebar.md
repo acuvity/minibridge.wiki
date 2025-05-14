@@ -13,6 +13,7 @@
 
 - [Overview](Overview)
 - [Authentication](Authentication)
+- [Fortifying Your LLM Toolchain with Minibridge](From-Rug-Pulls-to-SSRF:-Fortifying-Your-LLM-Toolchain-with-Minibridge)
 
 ### Docker
 
