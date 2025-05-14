@@ -13,7 +13,7 @@
 
 - [Overview](Overview)
 - [Authentication](Authentication)
-- [Fortifying Your LLM Toolchain with Minibridge](From-Rug-Pulls-to-SSRF:-Fortifying-Your-LLM-Toolchain-with-Minibridge)
+- [Fortifying Your LLM Toolchain with Minibridge](https://github.com/acuvity/minibridge/wiki/From-Rug-Pulls-to-SSRF:-Fortifying-Your-LLM-Toolchain-with-Minibridge)
 
 ### Docker
 
