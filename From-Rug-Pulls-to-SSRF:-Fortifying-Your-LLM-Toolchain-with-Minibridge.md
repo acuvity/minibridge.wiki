@@ -7,7 +7,7 @@ Modern LLM agents learn how to behave by consuming _tool descriptions_ and other
 
 ---
 
-### Resource-Integrity "Rug Pull"
+### 1. Resource-Integrity "Rug Pull"
 
 #### Why it exists
 
@@ -101,7 +101,7 @@ We see that the second attempt has been blocked as the tool description is not m
 
 ---
 
-### 2 Covert-Instruction Injection
+### 2. Covert-Instruction Injection
 
 #### Why it exists
 
@@ -175,7 +175,7 @@ We can see that we successfully blocked that tool description to reach the LLM.
 
 ---
 
-### 3 Shadowing Attacks
+### 3. Shadowing Attacks
 
 #### Why it exists
 
@@ -250,7 +250,7 @@ We can see that we successfully blocked that tool description to reach the LLM.
 
 ---
 
-### 4 Sensitive-Pattern Leakage
+### 4. Sensitive Information Disclosure
 
 #### Why it exists
 
@@ -314,7 +314,7 @@ We can see that the MCP tool response call has been mutated to redact sensitive 
 
 ---
 
-### 5 Cross-Origin Tool Access (LLM-powered SSRF)
+### 5. Cross-Origin Tool Access (LLM-powered SSRF)
 
 #### Why it exists
 
@@ -371,7 +371,7 @@ We can see that the attempt to reach that forbidden URL has been blocked.
 
 ---
 
-### 6 Schema Misuse & Type Confusion
+### 6. Schema Misuse & Type Confusion
 
 #### Why it exists
 
