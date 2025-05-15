@@ -1,5 +1,5 @@
 While Minibridge already offers advanced features such as strong client
-authentication and native WebSocket support, it can be further enhanced through
+authentication and SBOM validation, it can be further enhanced through
 integration with a Policer. A Policer is responsible for:
 
 - Authentication
@@ -74,7 +74,7 @@ The policer must return a response with the following information:
 
 ```json
 {
-  "allow": true,
+  "allow": false,
   "reasons": ["reason 1", "reason 2"],
   "mcp": null
 }
@@ -91,7 +91,7 @@ The policer must return a response with the following information:
 - In addition, if `allow` is `true`, and `mcp` is non null, Minibridge will swap
   the original MCP call with the one provided in the response, allowing Policers
   to mutate the call. For instance this can be used to hide some tools based on
-  the agent identity. You cannot change the MCP call id. If you do, it will be
+  the agent identity. You cannot change the MCP call ID. If you do, it will be
   overwritten with the original ID anyway.
 
 ### Available Policers
@@ -100,8 +100,8 @@ The policer must return a response with the following information:
 
 The Rego Policer allows to run the Police Request through a rego policy to
 decide if the request should be allowed or not. The Police Request is passed an
-input, and the rego policy must either return and `allow := true` or an empty
-`deny` string array.
+input, and the rego policy must either return and `allow := true` or `allow := false` and optionally
+a list of `reasons` containing strings explaining what's wrong with the request.
 
 > [!NOTE]
 > The rego package must be named `main`.
@@ -113,7 +113,7 @@ package main
 
 import rego.v1
 
-allow = true
+allow := true
 ```
 
 To deny the request:
