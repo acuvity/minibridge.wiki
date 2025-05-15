@@ -29,6 +29,6 @@ MINIBRIDGE_POLICER_HTTP_BEARER_TOKEN=X
 ```
 
 > [!NOTE]
-> This is extremely useful, especially when you need to start your
-> [Secure MCP Server](Secure-Container-Execution-&-Remote-Deployment)
+> This is useful when you need to start your
+> [Secure MCP Server](Docker-Enable-TLS#with-a-client-that-connect-directly-to-an-https-mcp-server)
 > by passing some environment variables to your Docker container
