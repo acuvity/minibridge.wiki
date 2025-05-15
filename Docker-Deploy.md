@@ -18,3 +18,6 @@ To deploy a Secure MCP Server using docker, simply use the following JSON defini
 ```
 
 The Secure MCP Server expose a **Minibridge AIO** and you can specify all the Minibridge arguments via an environment variable.
+
+> [!TIP]
+> Take a look at how to pass [arguments](Arguments)
